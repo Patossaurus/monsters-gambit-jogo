@@ -6,6 +6,9 @@
 
 <a href="https://patossaur.itch.io/monsters-gambit"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 <a href="https://patossaur.itch.io/monsters-gambit-demo"><img src="https://img.shields.io/badge/play%20the%20free%20demo-C81E34?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play the free demo"></a>
+<a href="https://youtu.be/RbBTURBs5ac"><img src="https://img.shields.io/badge/watch%20the%20trailer-1B1230?style=for-the-badge&logo=youtube&logoColor=FF2442" alt="Watch the trailer"></a>
+
+<p align="center"><a href="https://youtu.be/RbBTURBs5ac"><img src="fotos/trailer.jpg" alt="Watch the official trailer on YouTube: the whole cast around the chessboard under a burning fuse" width="720"></a><br><sub>▶ Watch the official trailer</sub></p>
 
 <p align="center"><img src="fotos/baroness.gif" alt="A cloud of bats turns into the Baroness, who sits down at the chessboard" width="560"></p>
 
