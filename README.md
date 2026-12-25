@@ -41,6 +41,8 @@ Apple silicon or Intel. The first time, open System Settings, Privacy & Security
 
 ## Credits
 
+Case study with the concept, art and UI: **[Behance](https://www.behance.net/gallery/260477279/Monsters-Gambit-Indie-Chess-Game-Brand-Art-UI)**.
+
 Design, art direction and UI by Pedro Alves ([Patossaurus](https://patossaurus.com.br)). Illustrations, code, text and part of the sound were made with AI tools. Some guests also live in [Hellcome to Transylvania](https://github.com/Patossaurus/hellcome-to-transylvania-jogo). The Departure Mono typeface is by Helena Zhang (SIL OFL 1.1).
 
 © 2026 Patossaurus. All rights reserved. Redistributing or modifying the game files is not allowed. The art and sound pack and the source project have their own license, included inside each one.
